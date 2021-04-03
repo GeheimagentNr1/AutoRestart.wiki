@@ -4,8 +4,8 @@ This is a Minecraft Forge mod.
 It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/auto-restart).
 
 ## Versions
-* [[1.X.X]] (Current)
-* [[2.X.X]] (Future)
+* [[1.x.x]] (Current)
+* [[2.x.x]] (Future)
 
 ## Support
 Support Level             | Minecraft Versions
