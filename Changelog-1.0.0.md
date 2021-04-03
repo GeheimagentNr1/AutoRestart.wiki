@@ -1,0 +1,2 @@
+- Command added that restarts the server
+- Server can be restart itself or with a restart script and a "restart" file with status codes
