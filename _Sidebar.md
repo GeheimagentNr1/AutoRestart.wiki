@@ -1,8 +1,8 @@
 [[Home]] (Overview)  
 
 ## Versions
-* [[1.X.X]] (Current)
-* [[2.X.X]] (Future)
+* [[1.x.x]] (Current)
+* [[2.x.x]] (Future)
 
 ## Changelogs
 * [[1.0.0|Changelog 1.0.0]]
