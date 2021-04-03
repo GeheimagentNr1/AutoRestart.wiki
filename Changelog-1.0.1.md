@@ -1,0 +1,1 @@
+- Auto Restart now works with Forge 1.16.1-32.0.67 or later
