@@ -8,12 +8,12 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aut
 * [[2.X.X]] (Future)
 
 ## Support
-Support Level             | Minecraft Versions
-------------------------- | ------------------
-STS / Current             | * (all)
-LTS                       | 
-Game Breaking Bug Support | 
-EOS / Unsupported         | 
+Support                   | Supported Minecraft Versions
+------------------------- | ----------------------------
+New Development and Fixes | All Versions
+Bug Fixes                 | 
+Critical Bug Fixes        | 
+End of Support            | 
 
 ## Changelogs
 * [[1.0.0|Changelog 1.0.0]]
