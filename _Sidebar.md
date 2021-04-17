@@ -4,6 +4,10 @@
 * [[1.X.X]] (Current)
 * [[2.X.X]] (Future)
 
+## Scripts
+* [[Linux Scripts]]
+* [[Windows Scripts]]
+
 ## Changelogs
 * [[1.0.0|Changelog 1.0.0]]
 * [[1.0.1|Changelog 1.0.1]]
