@@ -4,7 +4,7 @@ Everything, that is in angle brackets (<>) in the examples, must be replaced, by
 This script can be used to run the server once, i.e. if you configured Auto Restart to not use an external restart script.  
 You configure "restart_command" as the script with the path, where your start-script is located, i.e "<Path of your Minecraft server>/<Name of your script>.sh"  
 ```sh
-screen -d -m -S <Name of your Screen, i.e. your folders name without spaces> java -jar forge-<Minecraft version>-<Forge version>.jar
+bash -c 'cd <Path of your Minecraft server>; screen -d -m -S <Name of your Screen, i.e. your folders name without spaces> java -jar forge-<Minecraft version>-<Forge version>.jar'
 ```
 
 ### External Restart Script
