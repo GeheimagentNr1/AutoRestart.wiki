@@ -2,7 +2,7 @@ Everything, that is in angle brackets (<>) in the examples, must be replaced, by
 
 ## Restart Command Script
 This script can be used to run the server once, i.e. if you configured Auto Restart to not use an external restart script.  
-You configure "restart_command" as the script with the path, where your start-script is located, i.e "&lt;Path of your Minecraft server&gt;\\&lt;Name of your script&gt;.cmd" (All "\\" have to be "\\\\")  
+You configure "restart_command" as the script with the path, where your start-script is located, i.e "&lt;Path of your Minecraft server&gt;\\\\&lt;Name of your script&gt;.cmd" (All "\\" have to be "\\\\")  
 ```cmd
 cd "<Path of your Minecraft server>"
 start java -jar forge-<Minecraft version>-<Forge version>.jar
