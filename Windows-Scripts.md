@@ -13,7 +13,7 @@ These scripts are for the use, if you have configured, that you are using an ext
 The first script is named "restart_start.cmd". It is used to start the "restart_loop.cmd" script in a screen.  
 ```cmd
 cd "<Path of your Minecraft server>"
-start java -jar .\restart_loop.cmd
+start .\restart_loop.cmd
 ```
 
 The "restart_loop.sh" script has the logic in it, to restart or stop the server. It will restart the server always, except in the "./auto_restart/restart" file is "0".  
