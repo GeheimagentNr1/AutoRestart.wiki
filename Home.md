@@ -10,9 +10,9 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aut
 ## Support
 Support                   | Supported Minecraft Versions
 ------------------------- | ----------------------------
-New Development and Fixes | All Versions
-Bug Fixes                 | 
-Critical Bug Fixes        | 
+New Development and Fixes | 1.16.5
+Bug Fixes                 | 1.15.2
+Critical Bug Fixes        | 1.14.4, 1.16.1-1.16.4
 End of Support            | 
 
 ## Changelogs
