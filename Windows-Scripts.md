@@ -25,17 +25,16 @@ When the script reads the file,
 
 After the server was stopped for a restart, the script waits 5 seconds until it restarts the Minecraft server.
 ```cmd
+echo OFF
 :start
     java -Xmx<Amount of RAM in gigatytes you want to allocate to Minecraft>G -jar forge-<Minecraft version>-<Forge version>.jar
-    SET should_restart =<./auto_restart/restart
-    if %should_restart% == "0" goto stop
-    echo "If you want to stop the server completely, press STRG-C, \before the countdown is at 1!"
-    echo "Rebooting in:"
-    for i in 5 4 3 2 1 do(
-        echo "$i..."
-        timeout /T 1 /nobreak
-    )
+    SET /p should_restart=<./auto_restart/restart
+    echo %should_restart%
+    if %should_restart% EQU 0 goto stop
+    echo If you want to stop the server completely, press STRG-C, \before the countdown is at 1!
+    echo Rebooting in:
+    timeout /T 5 /nobreak
     echo 'Server restarts!'
-goto start
+    goto start
 :stop
 ```
