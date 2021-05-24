@@ -29,7 +29,6 @@ echo OFF
 :start
     java -Xmx<Amount of RAM in gigatytes you want to allocate to Minecraft>G -jar forge-<Minecraft version>-<Forge version>.jar
     SET /p should_restart=<./auto_restart/restart
-    echo %should_restart%
     if %should_restart% EQU 0 goto stop
     echo If you want to stop the server completely, press STRG-C, \before the countdown is at 1!
     echo Rebooting in:
