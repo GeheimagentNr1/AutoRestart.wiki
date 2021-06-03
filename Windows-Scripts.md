@@ -8,7 +8,7 @@ cd "<Path of your Minecraft server>"
 start java -jar forge-<Minecraft version>-<Forge version>.jar
 ```
 
-### External Restart Script
+## External Restart Script
 These scripts are for the use, if you have configured, that you are using an external restart script.  
 The first script is named "restart_start.cmd". It is used to start the "restart_loop.cmd" script in a screen.  
 ```cmd
