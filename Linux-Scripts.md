@@ -7,7 +7,7 @@ You configure "restart_command" as the script with the path, where your start-sc
 bash -c 'cd <Path of your Minecraft server>; screen -d -m -S <Name of your Screen, i.e. your folders name without spaces> java -jar forge-<Minecraft version>-<Forge version>.jar'
 ```
 
-### External Restart Script
+## External Restart Script
 These scripts are for the use, if you have configured, that you are using an external restart script.  
 The first script is named "restart_start.sh". It is used to start the "restart_loop.sh" script in a screen.  
 ```sh
