@@ -38,6 +38,6 @@ do
         echo "$i..."
         sleep 1
     done
-    echo 'Server restarts!'
+    echo 'Server neustart!'
 done
 ```
