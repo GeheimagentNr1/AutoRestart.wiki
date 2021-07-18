@@ -27,7 +27,7 @@ while true
 do
     java -Xmx<Amount of RAM in gigatytes you want to allocate to Minecraft>G -jar forge-<Minecraft version>-<Forge version>.jar
     read -r should_restart < ./auto_restart/restart
-    if [ $should_restart == "0" ]
+    if [ $should_restart = "0" ]
     then
         break
     fi
