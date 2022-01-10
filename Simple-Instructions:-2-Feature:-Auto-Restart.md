@@ -4,7 +4,7 @@ Do you want to [enable](#Enable-Auto-Restart) or [disable](#Disable-Auto-Restart
 
 ## Enable Auto Restart
 
-To enable the Auto Restart feature, you only have to set [auto_restart, enabled] to true. We want that the server restarts at 0 o'clock (12 am), 6 o'clock (6 am), 12 o'clock (12 pm) and 18 o'clock (6pm) and it shall warn the players 2 hours (2h), 1 hour (1h), 30 minutes (30m), 15 minutes (15m), 10 minutes (10m), 5 minutes (5m), 2 minutes (2m), 1 minute (1m), 30 seconds (30s), 15 seconds (15s) and 10 down to 1 second (10s, 9s, ..., 1s) before an automatic restart. The server shall restart on crashes.
+To enable the Auto Restart feature, you have to set [auto_restart, enabled] to true. We want that the server restarts at 0 o'clock (12 am), 6 o'clock (6 am), 12 o'clock (12 pm) and 18 o'clock (6pm) and it shall warn the players 2 hours (2h), 1 hour (1h), 30 minutes (30m), 15 minutes (15m), 10 minutes (10m), 5 minutes (5m), 2 minutes (2m), 1 minute (1m), 30 seconds (30s), 15 seconds (15s) and 10 down to 1 second (10s, 9s, ..., 1s) before an automatic restart. The server shall restart on crashes.
 
 In our example, the config would look like this:
 ```toml
