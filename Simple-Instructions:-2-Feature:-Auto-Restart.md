@@ -1,6 +1,6 @@
 The Auto Restart feature is the naming feature of the mod. With it, the server can be restarted at specified times.
 
-Do you want to [enable] or [disable] this feature?
+Do you want to [enable](#Enable Auto Restart) or [disable] this feature?
 
 ## Enable Auto Restart
 
