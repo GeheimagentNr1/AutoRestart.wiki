@@ -26,8 +26,8 @@ In our example, the config would look like this:
 
 ## Disable Auto Restart
 
-To disable the Auto Restart feature, you only have to set [auto_restart, enabled] to false. The other options don't have to changed.
-In our example, the config would look like this:
+To disable the Auto Restart feature, you only have to set [auto_restart, enabled] to false. The other options don't have to change.  
+In our example, the config would look like this:  
 ```toml
 #Option for auto restarting:
 [auto_restart]
