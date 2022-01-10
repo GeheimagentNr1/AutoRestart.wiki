@@ -7,7 +7,7 @@ Do you want to [enable](#Enable-Low-TPS-Restart) or [disable](#Disable-Low-TPS-R
 To enable the Low TPS Restart feature, you have to set [low_tps_restart, enabled] to true. We want, that the server restarts, if the TPS a below 15 for 2 minutes.
 
 In our example, the config would look like this:  
-```
+```toml
 #Options for restart, if the tps of server or its dimensions are low:
 [low_tps_restart]
 	#Delay, that the server must be below the defined TPS level, in order for it to be restarted.
@@ -28,7 +28,7 @@ In our example, the config would look like this:
 
 To disable the Low TPS Restart feature, you only have to set [low_tps_restart, enabled] to false. The other options don't have to change.  
 In our example, the config would look like this:  
-```
+```toml
 #Options for restart, if the tps of server or its dimensions are low:
 [low_tps_restart]
 	#Delay, that the server must be below the defined TPS level, in order for it to be restarted.
