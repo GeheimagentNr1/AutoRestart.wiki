@@ -7,7 +7,7 @@ Do you want to [enable](#Enable-Empty-Restart) or [disable](#Disable-Empty-Resta
 To enable the Empty Restart feature, you have to set [on_empty_restart, enabled] to true. We want, that the server restarts, if the server stays 5 minutes (5m) empty after the last player logged out.
 
 In our example, the config would look like this:  
-```
+```toml
 #Options for restart, if the server is empty:
 [on_empty_restart]
 	#Delay after the server should restart, if it is empty.
@@ -25,7 +25,7 @@ In our example, the config would look like this:
 
 To disable the Empty Restart feature, you only have to set [on_empty_restart, enabled] to false. The other options don't have to change.  
 In our example, the config would look like this:  
-```
+```toml
 #Options for restart, if the server is empty:
 [on_empty_restart]
 	#Delay after the server should restart, if it is empty.
