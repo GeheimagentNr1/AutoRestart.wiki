@@ -9,19 +9,32 @@ start java -jar forge-<Minecraft version>-<Forge version>.jar
 
 In our example with the directory "*C:\\servers\\Minecraft Server\\*", Minecraft version *1.16.5* and Forge version *36.2.23* it would look like this:
 ```cmd
-cd "C:\\servers\\Minecraft Server\\"
+cd "C:\servers\Minecraft Server\"
 start java -jar forge-1.16.5-36.2.23.jar
 ```
 
-Last, we have to feed the configuration file named **auto_restart-server.toml**. It is located in the *world\\serverconfig* directory in the installation directory of your server. In our example is in the directory "*C:\\servers\\Minecraft Server\\world\\serverconfig*".
-
-## Restart Command Script
-This script can be used to run the server once, i.e. if you configured Auto Restart to not use an external restart script.  
-You configure "restart_command" as the script with the path, where your start-script is located, i.e "&lt;Path of your Minecraft server&gt;\\\\&lt;Name of your script&gt;.cmd" (All "\\" have to be "\\\\")  
-```cmd
-cd "<Path of your Minecraft server>"
-start java -jar forge-<Minecraft version>-<Forge version>.jar
+Last, we have to feed the configuration file named **auto_restart-server.toml**. It is located in the *world\\serverconfig* directory in the installation directory of your server. In our example, is in the directory "*C:\\servers\\Minecraft Server\\world\\serverconfig*".  
+In the config file, we have to set *use_external_restart_script* to false and restart_command to *"<Path of your Minecraft server>\\start.cmd"*. (All "\\" have to be "\\\\".)
+```toml
+#Options for restarting:
+[restart]
+	#Is the server started by an external restart script?
+	use_external_restart_script = false
+	#Command that is executed on Server stopped to restart the server. Only called if "[restart, use_external_restart_script]" is false.
+	restart_command =  "<Path of your Minecraft server>\\start.cmd"
 ```
 
-Now we can start configuring the features of the **AutoRestart** mod.  
+In our example, it would look like this:
+```toml
+#Options for restarting:
+[restart]
+	#Is the server started by an external restart script?
+	use_external_restart_script = false
+	#Command that is executed on Server stopped to restart the server. Only called if "[restart, use_external_restart_script]" is false.
+	restart_command =  "C:\\servers\\Minecraft Server\\start.cmd"
+```
+
+Now we can start the Minecraft server and the Minecraft server restarts, if you use the */restart* command.
+
+After testing that the Minecraft server can restart, we continue configuring the features of the **Auto Restart** mod, starting with the mod naming *Auto Restart* feature.  
 [[Auto Restart Feature|Simple Instructions: 2 Feature: Auto Restart]]
