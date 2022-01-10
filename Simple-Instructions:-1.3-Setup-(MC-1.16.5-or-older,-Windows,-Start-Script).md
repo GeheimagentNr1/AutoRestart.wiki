@@ -8,5 +8,5 @@ cd "<Path of your Minecraft server>"
 start java -jar forge-<Minecraft version>-<Forge version>.jar
 ```
 
-Now we can start configuring the features of the **AutoRestart** mod.
+Now we can start configuring the features of the **AutoRestart** mod.  
 [[Auto Restart Feature|Simple Instructions: 2 Feature: Auto Restart]]
