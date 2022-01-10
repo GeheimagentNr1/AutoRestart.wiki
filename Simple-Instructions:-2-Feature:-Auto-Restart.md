@@ -46,4 +46,4 @@ In our example, the config would look like this:
 ```
 
 The second feature of the **Auto Restart** mod is to restart the server, if it's empty.
-[[Empty Restart Feature|Simple Instructions: 2 Feature: Empty Restart]]
+[[Empty Restart Feature|Simple Instructions: 3 Feature: Empty Restart]]
