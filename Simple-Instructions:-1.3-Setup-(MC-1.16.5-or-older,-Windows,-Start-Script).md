@@ -14,7 +14,7 @@ start java -jar forge-1.16.5-36.2.23.jar
 ```
 
 Last, we have to feed the configuration file named **auto_restart-server.toml**. It is located in the *world\\serverconfig* directory in the installation directory of your server. In our example, is in the directory "*C:\\servers\\Minecraft Server\\world\\serverconfig*".  
-In the config file, we have to set *use_external_restart_script* to false and restart_command to *"<Path of your Minecraft server>\\start.cmd"*. (All "\\" have to be "\\\\".)
+In the config file, we have to set *use_external_restart_script* to false and restart_command to *"\<Path of your Minecraft server\>\\start.cmd"*. (All "\\" have to be "\\\\".)
 ```toml
 #Options for restarting:
 [restart]
