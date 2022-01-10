@@ -4,13 +4,13 @@ First, you create a file named *start.cmd* in the "*C:\\servers\\Minecraft Serve
 Next, you insert the start script into the *start.cmd* file:
 ```cmd
 cd "<Path of your Minecraft server>"
-start java -jar forge-<Minecraft version>-<Forge version>.jar
+start java -Xmx<Amount of RAM in gigatytes you want to allocate to Minecraft>G -jar forge-<Minecraft version>-<Forge version>.jar
 ```
 
-In our example with the directory "*C:\\servers\\Minecraft Server\\*", Minecraft version *1.16.5* and Forge version *36.2.23* it would look like this:
+In our example we give the Minecraft server 6 GB RAM to use, with the directory "*C:\\servers\\Minecraft Server\\*", Minecraft version *1.16.5* and Forge version *36.2.23* it would look like this:
 ```cmd
 cd "C:\servers\Minecraft Server\"
-start java -jar forge-1.16.5-36.2.23.jar
+start java -Xmx6G -jar forge-1.16.5-36.2.23.jar
 ```
 
 Last, we have to feed the configuration file named **auto_restart-server.toml**. It is located in the *world\\serverconfig* directory in the installation directory of your server. In our example, is in the directory "*C:\\servers\\Minecraft Server\\world\\serverconfig*".  
