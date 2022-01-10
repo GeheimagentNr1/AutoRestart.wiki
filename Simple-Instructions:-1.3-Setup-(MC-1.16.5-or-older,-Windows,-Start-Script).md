@@ -1,4 +1,6 @@
-TODO
+In this example, we suppose, that you installed the Minecraft server in the directory "C:\\servers\\Minecraft Server\\".
+
+First you create a file named *start.cmd* in the "C:\\servers\\Minecraft Server\\" directory.
 
 ## Restart Command Script
 This script can be used to run the server once, i.e. if you configured Auto Restart to not use an external restart script.  
