@@ -1,19 +1,18 @@
-TODO
-## External Restart Script
-These scripts are for the use, if you have configured, that you are using an external restart script.  
-The first script is named "restart_start.sh". It is used to start the "restart_loop.sh" script in a screen.  
+In this example, we suppose, that you installed the Minecraft server in the directory "*/opt/minecraft/servers/Minecraft Server/*" and use the Minecraft version *1.16.5* and the Forge version *36.2.23*.
+
+First, you create a file named *restart_start.cmd* in the "*/opt/minecraft/servers/Minecraft Server/*" directory.  
+Next, you insert the restart start script into the *restart_start.cmd* file:
 ```sh
 bash -c 'cd <Path of your Minecraft server>; screen -d -m -S <Name of your Screen, i.e. your folders name without spaces> ./restart_loop.sh'
 ```
 
-The "restart_loop.sh" script has the logic in it, to restart or stop the server. It will restart the server always, except in the "./auto_restart/restart" file is "0".  
-The Auto Restart Mod writes "-1", "0" or "1" to the file.
-When the script reads the file,
-* "-1" means that server crashed.
-* "0" means the server was shutdown with the "/stop" command and should be stopped.
-* "1" means the server that the server was stopped with the "/restart" command or an auto restart and should be restarted.
+In our example, the Minecraft server is in the directory "*/opt/minecraft/servers/Minecraft Server/*" installed and the *restart_start.cmd* file would look like this:
+```sh
+bash -c 'cd /opt/minecraft/servers/Minecraft Server/; screen -d -m -S MinecraftServer ./restart_loop.sh'
+```
 
-After the server was stopped for a restart, the script waits 5 seconds until it restarts the Minecraft server.
+As a third step, you create a file named *restart_loop.cmd* in the "*/opt/minecraft/servers/Minecraft Server/*" directory.  
+Next, you insert the restart loop script into the *restart_loop.cmd* file:
 ```sh
 while true
 do
@@ -33,3 +32,42 @@ do
     echo 'Server neustart!'
 done
 ```
+
+In our example we give the Minecraft server 6 GB RAM to use, with Minecraft version *1.16.5* and Forge version *36.2.23* it would look like this:
+```sh
+while true
+do
+    java -Xmx6G -jar forge-1.16.5-36.2.23.jar
+    read -r should_restart < ./auto_restart/restart
+    if [ $should_restart = "0" ]
+    then
+        break
+    fi
+    echo 'If you want to stop the server completely, press STRG-C, \before the countdown is at 1!'
+    echo "Rebooting in:"
+    for i in 5 4 3 2 1
+    do
+        echo "$i..."
+        sleep 1
+    done
+    echo 'Server neustart!'
+done
+```
+
+Last, we have to feed the configuration file named **auto_restart-server.toml**. It is located in the *world/serverconfig* directory in the installation directory of your server. In our example, is in the directory "*/opt/minecraft/servers/Minecraft Server/world/serverconfig*".  
+In the config file, we have to set *use_external_restart_script* to true;
+
+In our example, it would look like this:
+```toml
+#Options for restarting:
+[restart]
+	#Is the server started by an external restart script?
+	use_external_restart_script = true
+	#Command that is executed on Server stopped to restart the server. Only called if "[restart, use_external_restart_script]" is false.
+	restart_command =  ""
+```
+
+Now we can start the Minecraft server and the Minecraft server restarts, if you use the */restart* command.
+
+After testing that the Minecraft server can restart, we continue configuring the features of the **Auto Restart** mod, starting with the mod naming *Auto Restart* feature.  
+[[Auto Restart Feature|Simple Instructions: 2 Feature: Auto Restart]]
