@@ -1,4 +1,4 @@
-This is a simple instruction how to set up and configure the **Auto Restart** mod.  
+This is a simple instruction, how to set up and configure the **Auto Restart** mod.  
 This instruction will guide you step by step through the setup of the **Auto Restart** mod.  
 
 The following things will be explained:
