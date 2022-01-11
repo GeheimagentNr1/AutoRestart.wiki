@@ -1,5 +1,8 @@
 [[Home]] (Overview)  
 
+## How to set up the mod?
+[[Simple Instructions]]
+
 ## Versions
 * [[1.X.X]]
 * [[2.X.X]] (Current)
