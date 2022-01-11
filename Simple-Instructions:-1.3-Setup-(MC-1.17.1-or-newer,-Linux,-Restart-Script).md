@@ -1,4 +1,4 @@
-In this example, we suppose, that you installed the Minecraft server in the directory "*/opt/minecraft/servers/Minecraft Server/*" and use the Minecraft version *1.16.5* and the Forge version *36.2.23*.
+In this example, we suppose, that you installed the Minecraft server in the directory "*/opt/minecraft/servers/Minecraft Server/*" and use the Minecraft version *1.18.1* and the Forge version *39.0.17*.
 
 First, you create a file named *restart_start.cmd* in the "*/opt/minecraft/servers/Minecraft Server/*" directory.  
 Next, you insert the restart start script into the *restart_start.cmd* file:
@@ -33,7 +33,7 @@ do
 done
 ```
 
-In our example we give the Minecraft server 6 GB RAM to use, with Minecraft version *1.16.5* and Forge version *36.2.23* it would look like this:
+In our example we give the Minecraft server 6 GB RAM to use, with Minecraft version *1.18.1* and Forge version *39.0.17* it would look like this:
 ```sh
 while true
 do
