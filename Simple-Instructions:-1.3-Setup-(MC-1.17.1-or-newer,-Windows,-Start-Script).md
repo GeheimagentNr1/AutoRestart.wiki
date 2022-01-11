@@ -10,7 +10,7 @@ start java -Xmx<Amount of RAM in gigatytes you want to allocate to Minecraft>G @
 In our example we give the Minecraft server 6 GB RAM to use, with the directory "*C:\\servers\\Minecraft Server\\*", Minecraft version *1.18.1* and Forge version *39.0.17* it would look like this:
 ```cmd
 cd "C:\servers\Minecraft Server\"
-start java -Xmx6G -jar @libraries/net/minecraftforge/forge/1.18.1-39.0.17/win_args.txt
+start java -Xmx6G @libraries/net/minecraftforge/forge/1.18.1-39.0.17/win_args.txt
 ```
 
 Last, we have to feed the configuration file named **auto_restart-server.toml**. It is located in the *world\\serverconfig* directory in the installation directory of your server. In our example, is in the directory "*C:\\servers\\Minecraft Server\\world\\serverconfig*".  
