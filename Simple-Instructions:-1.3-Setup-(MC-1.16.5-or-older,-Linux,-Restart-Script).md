@@ -1,6 +1,6 @@
 In this example, we suppose, that you installed the Minecraft server in the directory "*/opt/minecraft/servers/Minecraft Server/*" and use the Minecraft version *1.16.5* and the Forge version *36.2.23*.
 
-First, you create a file named *restart_start.cmd* in the "*/opt/minecraft/servers/Minecraft Server/*" directory.  
+First, you create a file named *restart_start.sh* in the "*/opt/minecraft/servers/Minecraft Server/*" directory.  
 Next, you insert the restart start script into the *restart_start.cmd* file:
 ```sh
 bash -c 'cd <Path of your Minecraft server>; screen -d -m -S <Name of your Screen, i.e. your folders name without spaces> ./restart_loop.sh'
@@ -11,7 +11,7 @@ In our example, the Minecraft server is in the directory "*/opt/minecraft/server
 bash -c 'cd /opt/minecraft/servers/Minecraft Server/; screen -d -m -S MinecraftServer ./restart_loop.sh'
 ```
 
-As a third step, you create a file named *restart_loop.cmd* in the "*/opt/minecraft/servers/Minecraft Server/*" directory.  
+As a third step, you create a file named *restart_loop.sh* in the "*/opt/minecraft/servers/Minecraft Server/*" directory.  
 Next, you insert the restart loop script into the *restart_loop.cmd* file:
 ```sh
 while true
