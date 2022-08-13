@@ -13,9 +13,9 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aut
 ## Support
 Support                   | Supported Minecraft Versions
 ------------------------- | ----------------------------
-New Development and Fixes | 1.19.1
+New Development and Fixes | 1.19.2
 Bug Fixes                 | 1.18.2
-Critical Bug Fixes        | 1.17.1, 1.19
+Critical Bug Fixes        | 1.17.1, 1.19-1.19.1
 End of Support            | 1.14.X-1.16.X, 1.18-1.18.1
 
 ## Changelogs
