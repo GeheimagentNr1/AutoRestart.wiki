@@ -1,7 +1,7 @@
 [[Home]] (Overview)  
 
 ## How to set up the mod?
-[[Simple Instructions]]
+[[Setup guide]]
 
 ## Versions
 * [[1.X.X]]
