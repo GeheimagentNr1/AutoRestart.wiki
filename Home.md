@@ -1,7 +1,7 @@
 Welcome to the Auto Restart wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/auto-restart).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/auto-restart) and [Modrinth](https://modrinth.com/mod/auto-restart).  
 
 ## How to set up the mod?
 [[Setup Guide]]
