@@ -10,13 +10,10 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aut
 * [[1.X.X]]
 * [[2.X.X]] (Current)
 
-## Support
-Support                   | Supported Minecraft Versions
-------------------------- | ----------------------------
-New Development and Fixes | 1.20.6
-Bug Fixes                 | 1.19.4
-Critical Bug Fixes        | 1.18.2, 1.20-1.20.4
-End of Support            | up to 1.18.1, 1.19-1.19.3
+# Support
+![Supported Versions Image](https://github.com/GeheimagentNr1/Online_Mod_Data/blob/master/Supported_Versions.png)  
+Minecraft versions, for which the mod is not released, are not supported.  
+You can find a text version [here](https://github.com/GeheimagentNr1/Online_Mod_Data/wiki/Supported-Versions).  
 
 ## Changelogs
 * [[1.0.0|Changelog 1.0.0]]
