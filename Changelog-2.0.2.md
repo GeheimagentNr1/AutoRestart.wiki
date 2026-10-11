@@ -1,1 +1,0 @@
-- Fix issue, that the auto restart stops working, because of the config not being loaded yet.

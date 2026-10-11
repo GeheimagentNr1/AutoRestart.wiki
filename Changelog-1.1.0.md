@@ -1,1 +1,0 @@
-- Config is now reloaded, when the file changes.

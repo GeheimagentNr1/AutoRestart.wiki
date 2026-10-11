@@ -1,5 +1,0 @@
-- IMPORTANT: Changed COMMON config to SERVER config, the name changed from "auto_restart.toml" to "auto_restart-server.toml". The config can now can be found in the "serverconfig" directory in the "world" directory
-- Updated mod metadata
-- It can now be configured, how many hours/minutes/seconds before an automatic restart a warning message shall be sent.
-- Added that if the server is empty for a delay after a player logged out, the server is restarted.
-- An option was added, that if the TPS are below a certain TPS level for a certain time, the server will be restarted.
