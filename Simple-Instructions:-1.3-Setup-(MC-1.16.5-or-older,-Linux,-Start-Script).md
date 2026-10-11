@@ -3,13 +3,20 @@ In this example, we suppose, that you installed the Minecraft server in the dire
 First, you create a file named *start.sh* in the "*/opt/minecraft/servers/Minecraft Server/*" directory.  
 Next, you insert the start script into the *start.sh* file:
 ```sh
-bash -c 'cd <Path of your Minecraft server>; screen -d -m -S <Name of your Screen, i.e. your directorys name without spaces> java -Xmx<Amount of RAM in gigatytes you want to allocate to Minecraft>G -jar forge-<Minecraft version>-<Forge version>.jar'
+#!/bin/bash
+cd "<Path of your Minecraft server>" || exit 1
+screen -d -m -S <Name of your Screen, i.e. your directory name without spaces> java -Xmx<Amount of RAM in gigabytes you want to allocate to Minecraft>G -jar forge-<Minecraft version>-<Forge version>.jar
 ```
 
 In our example we give the Minecraft server 6 GB RAM to use, with the directory "*/opt/minecraft/servers/Minecraft Server/*", Minecraft version *1.16.5* and Forge version *36.2.23* it would look like this:
 ```sh
-bash -c 'cd /opt/minecraft/servers/Minecraft Server/; screen -d -m -S MinecraftServer java -Xmx6G -jar forge-1.16.5-36.2.23.jar'
+#!/bin/bash
+cd "/opt/minecraft/servers/Minecraft Server" || exit 1
+screen -d -m -S MinecraftServer java -Xmx6G -jar forge-1.16.5-36.2.23.jar
 ```
+
+Then you make the script executable, so the server can start it: `chmod +x start.sh`  
+If you created the script on Windows, convert it to Linux line endings first: `sed -i 's/\r$//' start.sh` (see [[Troubleshooting]]).
 
 Last, we have to feed the configuration file named **auto_restart-server.toml**. It is located in the *world/serverconfig* directory in the installation directory of your server. In our example, is in the directory "*/opt/minecraft/servers/Minecraft Server/world/serverconfig*".  
 In the config file, we have to set *use_external_restart_script* to false and restart_command to *"\<Path of your Minecraft server\>/start.sh"*.
@@ -31,6 +38,8 @@ In our example, it would look like this:
 	#Command that is executed on Server stopped to restart the server. Only called if "[restart, use_external_restart_script]" is false.
 	restart_command =  "/opt/minecraft/servers/Minecraft Server/start.sh"
 ```
+
+**"restart_command" must only contain the path of the script, without any other commands or arguments** (i.e. not "bash start.sh" or "start.sh nogui"), because the whole value is used as the name of the program to start.  
 
 Now we can start the Minecraft server and the Minecraft server restarts, if you use the */restart* command.
 
