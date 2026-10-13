@@ -1,0 +1,1 @@
+- Fix the restart status file `auto_restart/restart` not being created, if the `auto_restart` folder already exists but the file does not (e.g. after deleting the file)
